@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crowdsec-mcp"
+version = "0.1.0"
+description = "Zero-dependency MCP server for CrowdSec IPS decisions, alerts, bouncers, and hub."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Yashkumar Navadiya"}]
+keywords = ["crowdsec", "ips", "security", "soc", "mcp"]
+dependencies = []
+
+[project.scripts]
+crowdsec-mcp = "crowdsec_mcp.server:main"
+
+[project.urls]
+Homepage = "https://mcprush.com/yashkumarnavadiya/crowdsec-mcp"
+Repository = "https://github.com/YashkumarNavadiya/crowdsec-mcp"
+Issues = "https://github.com/YashkumarNavadiya/crowdsec-mcp/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

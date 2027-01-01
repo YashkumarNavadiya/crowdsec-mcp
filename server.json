@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YashkumarNavadiya/crowdsec-mcp",
+  "title": "crowdsec-mcp",
+  "description": "Zero-dependency MCP server for CrowdSec IPS decisions, alerts, bouncers, and hub.",
+  "repository": {
+    "url": "https://github.com/YashkumarNavadiya/crowdsec-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "crowdsec-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CROWDSEC_MCP_ALLOWED_ROOTS",
+          "description": "Optional path-separated allowed root directories",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "CROWDSEC_MCP_BIN",
+          "description": "Optional path override for cscli",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
